@@ -6,14 +6,23 @@ import { pad2, supportDays } from "@/lib/content";
 /* Content                                                             */
 /* ------------------------------------------------------------------ */
 
-// TODO: set real starting prices (shown as "₦ [—]" until then).
-export const engagements = [
+// Prices aren't published yet: each shows "Custom quote". To publish one, set `price`
+// (e.g. "₦1,500,000") and the label switches to the "from" wording.
+export const engagements: {
+  name: string;
+  badge: string;
+  popular?: boolean;
+  desc: string;
+  priceLabel: string;
+  price?: string;
+  unpricedLabel: string;
+}[] = [
   {
     name: "MVP Sprint",
     badge: "4–6 weeks",
     desc: "Prove the idea with real users. One scoped phase covering design, build, launch and handover of the core features.",
     priceLabel: "Starting from",
-    price: "₦ [—]",
+    unpricedLabel: "Fixed price, per scope",
   },
   {
     name: "Product Build",
@@ -21,14 +30,14 @@ export const engagements = [
     popular: true,
     desc: "A complete product delivered in clear phases: web, mobile and backend, integrations and payments, QA and deployment.",
     priceLabel: "Per phase from",
-    price: "₦ [—]",
+    unpricedLabel: "Fixed price, per phase",
   },
   {
     name: "Ongoing Partner",
     badge: "Monthly",
     desc: "Keep improving after launch: priority fixes, new features each cycle, monitoring and hosting, direct team access.",
     priceLabel: "Per month from",
-    price: "₦ [—]",
+    unpricedLabel: "Fixed monthly fee",
   },
 ];
 
@@ -167,7 +176,7 @@ export function PricingHero() {
               </div>
               <div className="text-right">
                 <div className="text-xs text-ink/55">Fixed price</div>
-                <div className="disp text-2xl font-extrabold">₦ [—]</div>
+                <div className="disp text-2xl font-extrabold">Agreed upfront</div>
               </div>
             </div>
             <div className="mt-[18px] flex h-11 items-center justify-center rounded-full bg-ink text-sm font-semibold text-white">
@@ -222,9 +231,9 @@ export function Engagements() {
                   <p className="muted mt-2 text-[15px] leading-[1.6]">{e.desc}</p>
                 </div>
                 <div className="flex-[0_0_220px]">
-                  <div className="muted text-xs">{e.priceLabel}</div>
+                  <div className="muted text-xs">{e.price ? e.priceLabel : e.unpricedLabel}</div>
                   <div className="disp text-[30px] font-extrabold tracking-[-0.03em] text-green-dark">
-                    {e.price}
+                    {e.price ?? "Custom quote"}
                   </div>
                 </div>
                 <span className="lnk rowgo ml-auto">Get a quote →</span>

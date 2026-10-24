@@ -390,6 +390,7 @@ function ShotsVisual({
   return (
     <>
       <div
+        className="shots-browser"
         style={{
           position: "absolute",
           right: large ? -60 : -40,
@@ -430,6 +431,7 @@ function ShotsVisual({
         </div>
       </div>
       <div
+        className="shots-phone"
         style={{
           position: "absolute",
           right: large ? 64 : 30,
@@ -512,13 +514,16 @@ export function ProjectMedia({
         )}
       </div>
       <p
-        className="absolute bottom-[30px] left-7 m-0 font-semibold leading-[1.3] tracking-[-0.02em]"
+        className={`${project.shots ? "wtag-shots " : ""}absolute bottom-[30px] left-7 m-0 font-semibold leading-[1.3] tracking-[-0.02em]`}
         style={{ maxWidth: t.taglineW, fontSize: home ? 24 : 23, color: t.tagline }}
       >
         {project.tagline}
       </p>
       {/* On phones this layer shrinks into the bottom-right corner so it clears the tagline */}
-      <div aria-hidden="true" className="wvis absolute inset-0">
+      <div
+        aria-hidden="true"
+        className={`absolute inset-0 ${project.shots ? "wvis-shots" : "wvis"}`}
+      >
         {project.shots ? (
           <ShotsVisual shots={project.shots} size={size} large={(height ?? 0) > 400} />
         ) : (

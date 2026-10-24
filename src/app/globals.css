@@ -419,6 +419,25 @@
     transform: scale(0.62);
     transform-origin: right bottom;
   }
+  /* Cards with real screenshots: drop the browser (unreadable this small) and show the
+     phone at a readable size, rising from the bottom-right; the tagline gets more room */
+  .wvis-shots .shots-browser {
+    display: none;
+  }
+  .wvis-shots .shots-phone {
+    right: 20px !important;
+    top: 92px !important;
+    width: 124px !important;
+    padding: 5px !important;
+    border-radius: 22px !important;
+  }
+  .wvis-shots .shots-phone > div {
+    border-radius: 17px !important;
+  }
+  .wtag-shots {
+    max-width: calc(100% - 196px) !important;
+    font-size: 21px !important;
+  }
 
   .svc-tag {
     height: 42px;

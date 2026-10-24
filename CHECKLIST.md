@@ -39,7 +39,7 @@ Tick items off (`[x]`) as they're done.
 - [ ] Give each project a real **slug** (its URL, e.g. `/work/lekki-salon-bookings`) and set **`draft: false`** once it's real. Drafts can be previewed but are hidden from Google and the sitemap.
 
 ### Pricing page (`src/components/pricing/pricing-sections.tsx`)
-- [ ] **Starting prices** for MVP Sprint, Product Build (per phase) and Ongoing Partner (per month); all show `₦ [—]`. The hero's sample quote card also shows `₦ [—]`.
+- [x] **Prices: not published (your call).** The hero quote card keeps its look and shows "Fixed price: Agreed upfront"; the three options show "Custom quote" (labels: fixed price per scope / per phase / fixed monthly fee). To publish a price later, set `price` in `engagements` (`src/components/pricing/pricing-sections.tsx`) and the row switches to "Starting from ₦…".
 - [x] **Proposal turnaround**: usually within 3 days.
 - [x] **Pricing FAQ answers**: 5 answers, approved and live (payments: 50% to start, 50% on delivery; naira by bank transfer, USD abroad).
 
@@ -128,7 +128,7 @@ Steps (you do 1–3, I do the rest):
 - About and Services heroes keep their full 80px/96px padding on phones, as the design renders (its phone padding rule doesn't reach these heroes).
 - Services page publishes each core service as structured data for search engines (real content, so no placeholder risk).
 - Work filters: the design only drew the buttons; in the build they filter by each project's categories.
-- Projects with real screenshots (`shots` in `projects.ts`) show them on the card: the desktop view in a browser frame with the phone view in front, plus the project's own logo in the card label. Case-study pages show a `gallery` (desktop shots full width, phone shots three across, swiping sideways on phones). Projects without numbers yet use `status` instead of `results`; `timeline` is optional.
+- Projects with real screenshots (`shots` in `projects.ts`) show them on the card (on phones: the phone screenshot only, at a readable size, with a wider tagline; the browser frame is too small to read there): the desktop view in a browser frame with the phone view in front, plus the project's own logo in the card label. Case-study pages show a `gallery` (desktop shots full width, phone shots three across, swiping sideways on phones). Projects without numbers yet use `status` instead of `results`; `timeline` is optional.
 - Case-study cards on phones: in the design the illustration covers the tagline (and the mobile export overflows sideways). The build shrinks the illustration into the bottom-right corner on phones, on both Home and Work.
 - Home and Work cards share one component and one project list; the illustrations keep each page's exact sizes from the design.
 - Work hero: the text column is wider than on other pages (680px vs 520px basis) so "Products that had to" fits on one line; the illustration column narrows to fit.

@@ -342,6 +342,12 @@
 .acard:hover {
   transform: translateY(-3px);
 }
+@media (max-width: 374px) {
+  .hv.hv-fit {
+    zoom: 0.9;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .acard:hover {
     transform: none;
@@ -405,6 +411,11 @@
   }
   .hv {
     zoom: 0.6;
+  }
+  /* Single-card mockups (Pricing quote card) fit a phone at full size */
+  .hv.hv-fit {
+    zoom: 1;
+    height: 476px !important;
   }
   .hv-wrap {
     margin-top: 44px !important;

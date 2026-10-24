@@ -136,6 +136,7 @@ Steps (you do 1–3, I do the rest):
 - Unknown `/work/...` URLs return a real 404 with the site's 404 page.
 - **Type metrics match the design exactly.** Both fonts are the Google Fonts files the design uses (self-hosted via Fontsource), and line heights follow the design's browser default instead of Tailwind's built-in 1.5 and per-size values. Measured with real fonts on both sides, every desktop section on Home, About, Services and Pricing is within 2px of the design.
 - **Phones: stacked instead of squeezed.** In several places the design's phone layout squeezes 3–5 columns into a 390px screen (Home stats and phases, About values, Pricing "In every phase" and "How pricing works"), leaving one word per line. Its phone rules never take effect. The build stacks those into readable rows, which is what the rules intended.
+- Pricing hero quote card shows at full size on phones (the design shrank it to 60%, too small to read); the "Scope agreed" badge sits below the button there.
 - Home, Pricing and Contact FAQs publish FAQPage structured data (Google rich results). Home and Pricing FAQs share one component; Pricing FAQ has the `#faq` anchor the nav and Home link to.
 - Resources filters and "Load more" work (the design drew them as static buttons). Filtering also applies to the featured article. "Load more" only appears when there are more than 6 articles in the current filter, so with today's 6 placeholders it's hidden.
 - Resources hero "Pricing FAQ" button goes straight to `/pricing#faq`.

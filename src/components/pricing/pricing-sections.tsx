@@ -147,7 +147,7 @@ export function PricingHero() {
 
         {/* Sample quote card */}
         <div
-          className="hv relative h-[440px] w-full flex-[0_0_auto] phone:w-auto phone:flex-[1_1_400px]"
+          className="hv hv-fit relative h-[440px] w-full flex-[0_0_auto] phone:w-auto phone:flex-[1_1_400px]"
           role="img"
           aria-label="A sample phase quote card with scope items and an approve button"
         >

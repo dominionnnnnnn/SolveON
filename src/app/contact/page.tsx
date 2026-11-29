@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageOpenGraph } from "@/lib/seo";
 import { ContactFaq, ContactMain } from "@/components/contact/contact-sections";
 
 const description =
@@ -8,7 +9,7 @@ export const metadata: Metadata = {
   title: "Contact",
   description,
   alternates: { canonical: "/contact" },
-  openGraph: { title: "Contact", description, url: "/contact" },
+  openGraph: pageOpenGraph("Contact", description, "/contact"),
 };
 
 export default function ContactPage() {

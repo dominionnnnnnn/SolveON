@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage, type LegalSection } from "@/components/legal/legal-page";
+import { pageOpenGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms of service",
   description: `The terms that apply when you use the ${site.name} website.`,
   alternates: { canonical: "/terms" },
+  openGraph: pageOpenGraph(
+    "Terms of service",
+    `The terms that apply when you use the ${site.name} website.`,
+    "/terms",
+  ),
 };
 
 const mail = <a href={`mailto:${site.email}`}>{site.email}</a>;

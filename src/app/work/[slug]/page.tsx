@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ProjectCard, ProjectMedia } from "@/components/project-card";
 import { WorkCta } from "@/components/work/work-sections";
 import { getProject, nextProject, projects, type GalleryShot } from "@/lib/projects";
+import { pageOpenGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 // One page per project, built at deploy time.
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
     title,
     description: p.summary,
     alternates: { canonical: `/work/${p.slug}` },
-    openGraph: { title, description: p.summary, url: `/work/${p.slug}` },
+    openGraph: pageOpenGraph(title, p.summary, `/work/${p.slug}`),
     // Drafts can be previewed but stay out of search results.
     robots: p.draft ? { index: false, follow: true } : undefined,
   };

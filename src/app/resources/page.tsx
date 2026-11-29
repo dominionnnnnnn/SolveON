@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageOpenGraph } from "@/lib/seo";
 import { LatestGuides } from "@/components/resources/latest-guides";
 import { Newsletter } from "@/components/resources/newsletter";
 import { ResourcesHero } from "@/components/resources/resources-hero";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
   title: "Insights",
   description,
   alternates: { canonical: "/resources" },
-  openGraph: { title: "Insights", description, url: "/resources" },
+  openGraph: pageOpenGraph("Insights", description, "/resources"),
 };
 
 export default function ResourcesPage() {

@@ -6,10 +6,8 @@ export const site = {
   tagline: "Product, design, engineering and launch support from one small team.",
   description:
     "SolveON scopes, designs, builds and hands over software for businesses: web apps, mobile apps, backends, AI automation and websites, delivered in focused 4–6 week phases.",
-  // TODO: replace with the production domain once it's set up.
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://solveon-eight.vercel.app",
-  // TODO: real contact details.
-  email: "hello@solveon.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.solveon.com.ng",
+  email: "hello@solveon.com.ng",
   /** WhatsApp number in international format, digits only, e.g. "2348012345678". Empty = placeholder shown. */
   whatsapp: "2348083842079" as string,
   /** Booking link (e.g. Calendly or Cal.com). Empty = placeholder shown. */

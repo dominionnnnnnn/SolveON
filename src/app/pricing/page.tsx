@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageOpenGraph } from "@/lib/seo";
 import {
   Engagements,
   HowPricingWorks,
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
   title: "Pricing",
   description,
   alternates: { canonical: "/pricing" },
-  openGraph: { title: "Pricing", description, url: "/pricing" },
+  openGraph: pageOpenGraph("Pricing", description, "/pricing"),
 };
 
 export default function PricingPage() {

@@ -6,6 +6,7 @@ import {
   ServicesCta,
   ServicesHero,
 } from "@/components/services/services-sections";
+import { pageOpenGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 const description =
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
   title: "Services",
   description,
   alternates: { canonical: "/services" },
-  openGraph: { title: "Services", description, url: "/services" },
+  openGraph: pageOpenGraph("Services", description, "/services"),
 };
 
 // Describes each service to search engines.

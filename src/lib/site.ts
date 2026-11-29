@@ -5,7 +5,7 @@ export const site = {
   name: "SolveON",
   tagline: "Product, design, engineering and launch support from one small team.",
   description:
-    "SolveON scopes, designs, builds and hands over software for businesses: web apps, mobile apps, backends, AI automation and websites, delivered in focused 4–6 week phases.",
+    "SolveON is a Nigerian software development company. We design and build custom web apps, mobile apps, backends, AI automation and websites, delivered in focused 4–6 week phases.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.solveon.com.ng",
   email: "hello@solveon.com.ng",
   /** WhatsApp number in international format, digits only, e.g. "2348012345678". Empty = placeholder shown. */

@@ -10,13 +10,17 @@ import {
 } from "@/components/pricing/pricing-sections";
 
 const description =
-  "We price one focused phase at a time. After a short discovery call you get a written scope, timeline and fixed price, with design, QA and handover included.";
+  "Custom software development pricing in Nigeria. Get a written scope, timeline and fixed-price quote after a short discovery call, with design, QA and handover included.";
 
 export const metadata: Metadata = {
-  title: "Pricing",
+  title: "Software Development Pricing: Fixed-Price Quotes",
   description,
   alternates: { canonical: "/pricing" },
-  openGraph: pageOpenGraph("Pricing", description, "/pricing"),
+  openGraph: pageOpenGraph(
+    "Software Development Pricing: Fixed-Price Quotes",
+    description,
+    "/pricing",
+  ),
 };
 
 export default function PricingPage() {

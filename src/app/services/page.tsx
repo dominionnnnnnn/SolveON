@@ -10,13 +10,13 @@ import { pageOpenGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 const description =
-  "Web apps, mobile apps, backends and APIs, AI and WhatsApp automation, websites and MVPs. Each starts as a focused first phase, with design, QA, deployment and handover included.";
+  "Custom web app, mobile app, backend and API development, AI and WhatsApp automation, and websites for Nigerian businesses. Fixed-price phases with design, QA and handover included.";
 
 export const metadata: Metadata = {
-  title: "Services",
+  title: "Software Development Services in Nigeria",
   description,
   alternates: { canonical: "/services" },
-  openGraph: pageOpenGraph("Services", description, "/services"),
+  openGraph: pageOpenGraph("Software Development Services in Nigeria", description, "/services"),
 };
 
 // Describes each service to search engines.

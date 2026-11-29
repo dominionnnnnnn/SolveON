@@ -7,10 +7,10 @@ import { site } from "@/lib/site";
 const description = `${site.name} is a small Nigeria-based software team. We take what people need, turn it into working software, and stay accountable for it after launch.`;
 
 export const metadata: Metadata = {
-  title: "About",
+  title: "About Our Nigerian Software Development Team",
   description,
   alternates: { canonical: "/about" },
-  openGraph: pageOpenGraph("About", description, "/about"),
+  openGraph: pageOpenGraph("About Our Nigerian Software Development Team", description, "/about"),
 };
 
 export default function AboutPage() {

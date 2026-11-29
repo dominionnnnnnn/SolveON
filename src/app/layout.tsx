@@ -25,7 +25,7 @@ const jakarta = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Software built around what you actually need`,
+    default: `${site.name} | Software Development Company in Nigeria`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_NG",
     url: "/",
-    title: `${site.name} | Software built around what you actually need`,
+    title: `${site.name} | Software Development Company in Nigeria`,
     description: site.description,
   },
   twitter: {

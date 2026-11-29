@@ -25,7 +25,7 @@ const jakarta = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} | Software built around what you actually need`,
+    default: `${site.name} | Software Development Company in Nigeria`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_NG",
     url: "/",
-    title: `${site.name} | Software built around what you actually need`,
+    title: `${site.name} | Software Development Company in Nigeria`,
     description: site.description,
   },
   twitter: {
@@ -54,9 +54,12 @@ export const viewport: Viewport = {
 // Organization structured data for search engines.
 const orgJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": ["Organization", "ProfessionalService"],
+  "@id": `${site.url}/#organization`,
   name: site.name,
   url: site.url,
+  description: site.description,
+  areaServed: "Worldwide",
   logo: `${site.url}/brand/solveon-icon-512.png`,
   email: site.email,
   address: { "@type": "PostalAddress", addressCountry: "NG" },
@@ -73,6 +76,16 @@ const orgJsonLd = {
     })),
 };
 
+const webSiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${site.url}/#website`,
+  name: site.name,
+  url: site.url,
+  inLanguage: "en-NG",
+  publisher: { "@id": `${site.url}/#organization` },
+};
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geist.variable} ${jakarta.variable}`}>
@@ -80,6 +93,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd).replace(/</g, "\\u003c") }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(webSiteJsonLd).replace(/</g, "\\u003c"),
+          }}
         />
         <a
           href="#main"

@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
 import { LegalPage, type LegalSection } from "@/components/legal/legal-page";
+import { pageOpenGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
   description: `How ${site.name} collects, uses and protects your personal information.`,
   alternates: { canonical: "/privacy" },
+  openGraph: pageOpenGraph(
+    "Privacy policy",
+    `How ${site.name} collects, uses and protects your personal information.`,
+    "/privacy",
+  ),
 };
 
 const mail = <a href={`mailto:${site.email}`}>{site.email}</a>;
